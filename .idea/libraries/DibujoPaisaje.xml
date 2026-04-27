@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="DibujoPaisaje">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/dist/DibujoPaisaje.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
